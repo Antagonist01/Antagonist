@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import fs from 'node:fs';
-import { projects, themes, validTheme, filterProjects, searchPortfolio, contactLink, profile } from '../assets/content.js';
+import { projects, galleryProjects, themes, validTheme, filterProjects, searchPortfolio, contactLink, profile } from '../assets/content.js';
 
 test('theme preferences accept only the three supported palettes', () => {
   for (const theme of themes) assert.equal(validTheme(theme), theme);
@@ -22,7 +22,7 @@ test('quick find supports case-insensitive multiple terms and empty or unmatched
   assert.deepEqual(searchPortfolio('paisa typescript').map(item => item.id), ['paisa']);
   assert.ok(searchPortfolio('mca').some(item => item.id === 'about'));
   assert.ok(searchPortfolio('email').some(item => item.id === 'contact'));
-  assert.equal(searchPortfolio('').length, 10);
+  assert.equal(searchPortfolio('').length, 25);
   assert.deepEqual(searchPortfolio('<script>alert(1)</script>'), []);
 });
 
@@ -61,4 +61,21 @@ test('the static page preserves source links and has a card and case-study contr
   assert.equal(ids.length, new Set(ids).size, 'No duplicate IDs');
   for (const [, target] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(target), target);
   for (const theme of themes) assert.ok(html.includes('name="theme" value="' + theme + '"'));
+});
+
+
+test('the project archive has public HTTPS links, local captures and static descriptions', () => {
+  const html=fs.readFileSync(new URL('../index.html', import.meta.url),'utf8');
+  const combined=[...projects,...galleryProjects];
+  assert.equal(new Set(combined.map(p=>p.id)).size,combined.length);
+  for(const p of galleryProjects){
+    assert.equal(new URL(p.live).protocol,'https:');
+    assert.ok(p.source.startsWith('https://github.com/Antagonist01/'));
+    assert.ok(html.includes('data-project="'+p.id+'"'));
+    assert.ok(html.includes('href="'+p.live+'"'));
+    assert.ok(fs.statSync(new URL('../'+p.screenshot,import.meta.url)).size>2500);
+    assert.ok(searchPortfolio(p.title).some(i=>i.id===p.id));
+  }
+  assert.equal(galleryProjects.filter(p=>p.group==='portfolio').length,4);
+  assert.match(galleryProjects.find(p=>p.id==='jinwoo').note,/fictional/i);
 });

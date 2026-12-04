@@ -22,9 +22,9 @@ Node.js is used for the small test suite; Python 3 serves the local preview. Pro
 - The newer user-supplied résumé is the source for employment dates and professional outcomes. The figures for GateMR processing/error improvements and weekly reporting time saved are experience claims supplied by the owner, not portfolio benchmarks.
 - The public JSON-backed Carbon Records Manager is distinct from the employer's MS SQL system. The footprint calculator is described as an estimation prototype with session-local history. The Power BI repository contains one Amazon dashboard workbook.
 - The résumé-improvement advice was treated as suggestions, not proof of RAG, Snowflake, PySpark, vector-database or cloud-platform experience. Those claims were not added.
-- No employer assets, company workspaces, generated records, private datasets, account secrets or email/Drive content were copied. Existing repositories were used as references and were not modified.
+- No employer assets, company workspaces, generated records, private datasets, account secrets or email/Drive content were copied. The earlier Portfolio1–4 repositories were separately prepared for public hosting at the user’s request; each keeps its own design and includes its own change note.
 - Paisa links to its public app; its private repository is not offered as a public source destination.
-- Project graphics are custom illustrations. Sample expense amounts and charts are labelled as previews, not real account or business data.
+- Paisa, Digital Drift and the project archive use real public-site screenshots. Three data-project graphics remain explicitly illustrative; no private ledger, underlying business dataset or employer desktop screen is pictured. See [capture sources](assets/screenshots/README.md).
 
 ## Themes and interactions
 
@@ -38,7 +38,7 @@ Publish the `main` branch root with GitHub Pages. `.nojekyll` keeps the assets u
 
 Live site: [shivam-dwivedi-portfolio](https://antagonist01.github.io/shivam-dwivedi-portfolio/)
 
-Verified with six automated tests and browser checks at 320, 393, 768, 1024 and 1440 pixels. The published GitHub Pages site was also checked on desktop and mobile layouts, including all three themes, project dialogs, search, keyboard controls, preference storage and reduced motion.
+Verified with seven automated tests and browser checks at 320, 393, 768, 1024 and 1440 pixels. The published GitHub Pages site was also checked on desktop and mobile layouts, including all three themes, project dialogs, search, keyboard controls, preference storage and reduced motion.
 
 `resume.html` is the readable print version; `resume.pdf` is its generated one-page download. Keep both aligned when updating the profile. External Google Fonts have system-font fallbacks.
 
@@ -47,3 +47,13 @@ Verified with six automated tests and browser checks at 320, 393, 768, 1024 and 
 Created the portfolio from the supplied résumé, tempPort reference and verified personal project metadata. Built three switchable palettes, responsive page sections, project filters/case studies, workflow interactions, keyboard search, contact-draft and clipboard feedback, reduced-motion support, PDF résumé and social-preview artwork.
 
 By **Codex (GPT-6; reasoning: not exposed)**.
+
+## Public project archive and design refresh
+
+Added ten smaller projects and four earlier portfolio demos with screenshots, short descriptions, public source links and live-site links. The primary project filters still focus on five selected cases. Quick find also searches the archive. The old fictional-character exercises are labelled as such. The Carbon Calculator hosted demo was unavailable during verification, so its case links to source instead.
+
+The long page now changes between a dark opening, a warm paper project section, a cool playground, a light About section and a colored Contact panel. All three palette choices remain available. Images are local WebP files, loaded lazily in cards; there are no live embeds, tracking scripts or new dependencies. [Design research and decisions](DESIGN-NOTES.md).
+
+By **Codex (GPT-6; reasoning: not exposed)**.
+
+The archive refresh was checked with all fourteen archive dialogs and screenshots at desktop and 320px widths, all three palettes, archive search, and HTTP checks for all sixteen linked live pages. The earlier Portfolio1–4 sites passed their own TypeScript, build, contact-helper and desktop/narrow-browser checks before publication.

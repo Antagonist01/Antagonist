@@ -1,0 +1,26 @@
+# Public project screenshots
+
+Captured on 4 December 2026 in an isolated, signed-out browser at a desktop viewport. These are native browser captures, not generated mockups. No email, Drive, private account ledger, posts, credentials or employer workspace was accessed. Screenshots are local WebP files; the site does not embed the source apps or send visitors to an image proxy.
+
+| File | Public page |
+| --- | --- |
+| paisa.webp | [Paisa](https://expense-tracker-dun-iota-50.vercel.app) |
+| drift.webp | [Digital Drift](https://digitaldrift-mu.vercel.app/auth/login) |
+| tindog.webp | [TinDog](https://antagonist01.github.io/TinDog/) |
+| move-it.webp | [Move It](https://antagonist01.github.io/Move-IT/) |
+| drum-kit.webp | [Drum Kit](https://antagonist01.github.io/DrumKit/) |
+| temperature.webp | [Temperature Converter](https://antagonist01.github.io/Task2-Bharat-Intern/) |
+| co2-interface.webp | [CO₂e Entry Interface](https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html) |
+| shadow.webp | [Shadow](https://antagonist01.github.io/Shadow/) |
+| jinwoo.webp | [Sung Jinwoo](https://antagonist01.github.io/SungJinwoo/) |
+| drift-early.webp | [Digital Drift · early version](https://digital-drift-omega.vercel.app/new) |
+| retro-portfolio.webp | [First portfolio experiments](https://antagonist01.github.io/Portfolio/) |
+| temp-portfolio.webp | [The temporary portfolio](https://antagonist01.github.io/tempPort/) |
+| portfolio1.webp | [Portfolio 1](https://antagonist01.github.io/Portfolio1/) |
+| portfolio2.webp | [Portfolio 2](https://antagonist01.github.io/Portfolio2/) |
+| portfolio3.webp | [Portfolio 3](https://antagonist01.github.io/Portfolio3/) |
+| portfolio4.webp | [Portfolio 4](https://antagonist01.github.io/Portfolio4/) |
+
+Three selected data projects still use explicitly illustrative HTML/CSS graphics because no public application screenshot was available. The fictional-character sites in the archive are marked as learning exercises. The earlier Portfolio1–4 sites were captured after their hosting fixes.
+
+By **Codex (GPT-6; reasoning: not exposed)**.

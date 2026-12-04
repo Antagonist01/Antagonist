@@ -13,6 +13,7 @@ export const validTheme = value => themes.includes(value) ? value : 'violet';
 
 export const projects = [
   {
+    screenshot: 'assets/screenshots/paisa.webp', alt: 'Paisa welcome screen, captured without an account',
     id: 'paisa', title: 'Paisa', category: 'web', label: 'Personal product',
     summary: 'Everyday expenses, with room to see the bigger picture.',
     stack: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL'],
@@ -26,6 +27,7 @@ export const projects = [
     outcome: 'A practical personal product with a queue-based capture flow and dev, stage and production release checks.',
   },
   {
+    screenshot: 'assets/screenshots/drift.webp', alt: 'Digital Drift public sign-in page',
     id: 'drift', title: 'Digital Drift', category: 'web', label: 'Publishing platform',
     summary: 'A place for passing thoughts to become published stories.',
     stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL'],
@@ -43,12 +45,12 @@ export const projects = [
     summary: 'Exploring everyday footprint inputs through a visual interface.',
     stack: ['Python', 'Streamlit', 'Pandas'],
     source: 'https://github.com/Antagonist01/Personal-Carbon-Emission-Calculator',
-    live: 'https://personal-carbon-emission-calculator.streamlit.app/',
+    live: null,
     intro: 'A Streamlit prototype for exploring how transport, energy, diet and waste inputs contribute to a personal footprint estimate.',
     challenge: 'Turn several kinds of everyday inputs and country-specific units into a readable breakdown.',
     approach: 'Python calculations feed a Streamlit interface with country/unit choices, category breakdowns and session-based calculation history.',
     decisions: ['Group inputs by the activities a visitor can recognise.', 'Expose country and unit choices alongside the input fields.', 'Use a visual breakdown to explain the composition of an estimate.'],
-    note: 'An estimation prototype, not a certified emissions report. Calculation history is kept within the Streamlit session; it is not an account-backed ledger.',
+    note: 'The hosted demo was unavailable during verification; the source remains available. An estimation prototype, not a certified emissions report. Calculation history is kept within the Streamlit session; it is not an account-backed ledger.',
     outcome: 'A hands-on exploration of Python, interactive data inputs and sustainability communication.',
   },
   {
@@ -77,6 +79,258 @@ export const projects = [
   },
 ];
 
+export const galleryProjects = [
+  {
+    "id": "tindog",
+    "title": "TinDog",
+    "summary": "A playful responsive landing page exploring Bootstrap layouts, pricing cards and a small-screen navigation.",
+    "intro": "A playful responsive landing page exploring Bootstrap layouts, pricing cards and a small-screen navigation.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "Bootstrap"
+    ],
+    "source": "https://github.com/Antagonist01/TinDog",
+    "live": "https://antagonist01.github.io/TinDog/",
+    "label": "Front-end exercise",
+    "group": "lab",
+    "screenshot": "assets/screenshots/tindog.webp",
+    "alt": "TinDog public website screenshot",
+    "note": "An earlier learning project. The screenshot shows its public interface, not a production customer service."
+  },
+  {
+    "id": "move-it",
+    "title": "Move It",
+    "summary": "A moving-service landing page with navigation, feature sections and a carousel. A Bootstrap interface exercise.",
+    "intro": "A moving-service landing page with navigation, feature sections and a carousel. A Bootstrap interface exercise.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "Bootstrap"
+    ],
+    "source": "https://github.com/Antagonist01/Move-IT",
+    "live": "https://antagonist01.github.io/Move-IT/",
+    "label": "Front-end exercise",
+    "group": "lab",
+    "screenshot": "assets/screenshots/move-it.webp",
+    "alt": "Move It public website screenshot",
+    "note": "An earlier learning project. The screenshot shows its public interface, not a production customer service."
+  },
+  {
+    "id": "drum-kit",
+    "title": "Drum Kit",
+    "summary": "Click a drum or use the keyboard to play sounds. A small experiment in browser events and audio feedback.",
+    "intro": "Click a drum or use the keyboard to play sounds. A small experiment in browser events and audio feedback.",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "source": "https://github.com/Antagonist01/DrumKit",
+    "live": "https://antagonist01.github.io/DrumKit/",
+    "label": "Browser interaction",
+    "group": "lab",
+    "screenshot": "assets/screenshots/drum-kit.webp",
+    "alt": "Drum Kit public website screenshot",
+    "note": "An earlier learning project. The screenshot shows its public interface, not a production customer service."
+  },
+  {
+    "id": "temperature",
+    "title": "Temperature Converter",
+    "summary": "A compact browser tool for converting Celsius and Fahrenheit, made during a web-development internship.",
+    "intro": "A compact browser tool for converting Celsius and Fahrenheit, made during a web-development internship.",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "source": "https://github.com/Antagonist01/Task2-Bharat-Intern",
+    "live": "https://antagonist01.github.io/Task2-Bharat-Intern/",
+    "label": "Small utility",
+    "group": "lab",
+    "screenshot": "assets/screenshots/temperature.webp",
+    "alt": "Temperature Converter public website screenshot",
+    "note": "An earlier learning project. The screenshot shows its public interface, not a production customer service."
+  },
+  {
+    "id": "co2-interface",
+    "title": "CO₂e Entry Interface",
+    "summary": "A static exploration of Scope 1, 2 and 3 emissions entry forms, with separate input screens.",
+    "intro": "A static exploration of Scope 1, 2 and 3 emissions entry forms, with separate input screens.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "source": "https://github.com/Antagonist01/Prototype-CO2e-Tracker",
+    "live": "https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html",
+    "label": "Interface prototype",
+    "group": "lab",
+    "screenshot": "assets/screenshots/co2-interface.webp",
+    "alt": "CO₂e Entry Interface public website screenshot",
+    "note": "A static interface prototype. These screens do not provide an account-backed reporting service, validated emissions methodology or persistent uploads."
+  },
+  {
+    "id": "shadow",
+    "title": "Shadow",
+    "summary": "A character-inspired fan page experimenting with an illustrated masthead, light surfaces and typography.",
+    "intro": "A character-inspired fan page experimenting with an illustrated masthead, light surfaces and typography.",
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
+    "source": "https://github.com/Antagonist01/Shadow",
+    "live": "https://antagonist01.github.io/Shadow/",
+    "label": "Fan-site exercise",
+    "group": "lab",
+    "screenshot": "assets/screenshots/shadow.webp",
+    "alt": "Shadow public website screenshot",
+    "note": "An unofficial fan-site exercise. Fictional character details are not professional or biographical claims about Shivam."
+  },
+  {
+    "id": "jinwoo",
+    "title": "Sung Jinwoo",
+    "summary": "An early character-portfolio experiment using a fictional persona to explore a personal-site layout.",
+    "intro": "An early character-portfolio experiment using a fictional persona to explore a personal-site layout.",
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
+    "source": "https://github.com/Antagonist01/SungJinwoo",
+    "live": "https://antagonist01.github.io/SungJinwoo/",
+    "label": "Character-site exercise",
+    "group": "lab",
+    "screenshot": "assets/screenshots/jinwoo.webp",
+    "alt": "Sung Jinwoo public website screenshot",
+    "note": "An unofficial fictional-character exercise. Its character biography and claims are not Shivam’s résumé."
+  },
+  {
+    "id": "drift-early",
+    "title": "Digital Drift · early version",
+    "summary": "An earlier iteration of the blog application, with a simple post editor and server-rendered pages.",
+    "intro": "An earlier iteration of the blog application, with a simple post editor and server-rendered pages.",
+    "stack": [
+      "Node.js",
+      "Express",
+      "EJS"
+    ],
+    "source": "https://github.com/Antagonist01/DigitalDrift",
+    "live": "https://digital-drift-omega.vercel.app/new",
+    "label": "Earlier web project",
+    "group": "lab",
+    "screenshot": "assets/screenshots/drift-early.webp",
+    "alt": "Digital Drift · early version public website screenshot",
+    "note": "An earlier public version of Digital Drift. The screenshot is an empty editor; no visitor posts or signed-in account information were captured."
+  },
+  {
+    "id": "retro-portfolio",
+    "title": "First portfolio experiments",
+    "summary": "An early personal-site experiment with a character-led layout, preserved as part of the design journey.",
+    "intro": "An early personal-site experiment with a character-led layout, preserved as part of the design journey.",
+    "stack": [
+      "HTML",
+      "CSS"
+    ],
+    "source": "https://github.com/Antagonist01/Portfolio",
+    "live": "https://antagonist01.github.io/Portfolio/",
+    "label": "Design archive",
+    "group": "lab",
+    "screenshot": "assets/screenshots/retro-portfolio.webp",
+    "alt": "First portfolio experiments public website screenshot",
+    "note": "An earlier design experiment using a fictional persona. Refer to the current portfolio and résumé for current professional information."
+  },
+  {
+    "id": "temp-portfolio",
+    "title": "The temporary portfolio",
+    "summary": "The earlier portfolio that supplied the starting reference for this site: a record of the layout and content before the rebuild.",
+    "intro": "The earlier portfolio that supplied the starting reference for this site: a record of the layout and content before the rebuild.",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "source": "https://github.com/Antagonist01/tempPort",
+    "live": "https://antagonist01.github.io/tempPort/",
+    "label": "Design archive",
+    "group": "lab",
+    "screenshot": "assets/screenshots/temp-portfolio.webp",
+    "alt": "The temporary portfolio public website screenshot",
+    "note": "An earlier personal portfolio, preserved as an archive. The current site and résumé carry the updated professional information."
+  },
+  {
+    "id": "portfolio1",
+    "title": "Portfolio 1",
+    "summary": "A code-window hero, a split layout and a blue-to-purple visual direction.",
+    "intro": "A code-window hero, a split layout and a blue-to-purple visual direction.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "source": "https://github.com/Antagonist01/Portfolio1",
+    "live": "https://antagonist01.github.io/Portfolio1/",
+    "label": "Earlier portfolio",
+    "group": "portfolio",
+    "screenshot": "assets/screenshots/portfolio1.webp",
+    "alt": "Portfolio 1 public website screenshot",
+    "note": "An earlier design, republished with accurate résumé details, real project links and a contact form that opens an email draft. No backend or database is required to explore it."
+  },
+  {
+    "id": "portfolio2",
+    "title": "Portfolio 2",
+    "summary": "Pastel gradients, a compact hero and a timeline-led experience section.",
+    "intro": "Pastel gradients, a compact hero and a timeline-led experience section.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "source": "https://github.com/Antagonist01/Portfolio2",
+    "live": "https://antagonist01.github.io/Portfolio2/",
+    "label": "Earlier portfolio",
+    "group": "portfolio",
+    "screenshot": "assets/screenshots/portfolio2.webp",
+    "alt": "Portfolio 2 public website screenshot",
+    "note": "An earlier design, republished with accurate résumé details, real project links and a contact form that opens an email draft. No backend or database is required to explore it."
+  },
+  {
+    "id": "portfolio3",
+    "title": "Portfolio 3",
+    "summary": "A code-panel introduction, interactive skill categories and animated particle connections.",
+    "intro": "A code-panel introduction, interactive skill categories and animated particle connections.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "source": "https://github.com/Antagonist01/Portfolio3",
+    "live": "https://antagonist01.github.io/Portfolio3/",
+    "label": "Earlier portfolio",
+    "group": "portfolio",
+    "screenshot": "assets/screenshots/portfolio3.webp",
+    "alt": "Portfolio 3 public website screenshot",
+    "note": "An earlier design, republished with accurate résumé details, real project links and a contact form that opens an email draft. No backend or database is required to explore it."
+  },
+  {
+    "id": "portfolio4",
+    "title": "Portfolio 4",
+    "summary": "A spacious layout, responsive project previews and a blue/cyan light-and-dark direction.",
+    "intro": "A spacious layout, responsive project previews and a blue/cyan light-and-dark direction.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "source": "https://github.com/Antagonist01/Portfolio4",
+    "live": "https://antagonist01.github.io/Portfolio4/",
+    "label": "Earlier portfolio",
+    "group": "portfolio",
+    "screenshot": "assets/screenshots/portfolio4.webp",
+    "alt": "Portfolio 4 public website screenshot",
+    "note": "An earlier design, republished with accurate résumé details, real project links and a contact form that opens an email draft. No backend or database is required to explore it."
+  }
+];
+
 export const flow = {
   brief: { title: 'Start with the actual work.', text: 'Understand the workflow, the people using it, and the manual steps that get in their way.', tools: 'Requirements · workflow mapping · operational context' },
   build: { title: 'Make the useful part work.', text: 'Build focused interfaces, connect the data, and give each part of the system a clear responsibility.', tools: 'Python · JavaScript · SQL · APIs' },
@@ -90,13 +344,14 @@ export function filterProjects(category = 'all') {
 
 export function searchPortfolio(query = '') {
   const pages = [
+    { type: 'section', id: 'playground', title: 'The playground', detail: 'Live experiments and earlier portfolios', keywords: 'archive designs demos portfolios' },
     { type: 'section', id: 'work', title: 'Selected work', detail: 'Projects and case studies', keywords: 'portfolio projects products' },
     { type: 'section', id: 'capabilities', title: 'Capabilities', detail: 'How I build and work with data', keywords: 'skills python javascript sql automation APIs' },
     { type: 'section', id: 'experience', title: 'Experience', detail: 'Professional work and outcomes', keywords: 'career jobs rmx gamerun' },
     { type: 'section', id: 'about', title: 'About Shivam', detail: 'Background and education', keywords: 'mca bca university delhi' },
     { type: 'section', id: 'contact', title: 'Get in touch', detail: profile.email, keywords: 'email contact linkedin hire' },
   ];
-  const items = [...pages, ...projects.map(project => ({ type: 'project', id: project.id, title: project.title, detail: project.stack.join(' · '), keywords: project.summary + ' ' + project.stack.join(' ') }))];
+  const items = [...pages, ...[...projects, ...galleryProjects].map(project => ({ type: 'project', id: project.id, title: project.title, detail: project.stack.join(' · '), keywords: project.summary + ' ' + project.stack.join(' ') }))];
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   return items.filter(item => terms.every(term => (item.title + ' ' + item.detail + ' ' + item.keywords).toLowerCase().includes(term)));
 }

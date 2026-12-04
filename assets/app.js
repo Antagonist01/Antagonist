@@ -1,4 +1,4 @@
-import { profile, projects, flow, validTheme, filterProjects, searchPortfolio, contactLink } from './content.js';
+import { profile, projects, galleryProjects, flow, validTheme, filterProjects, searchPortfolio, contactLink } from './content.js';
 
 const root = document.documentElement;
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -134,7 +134,7 @@ function projectSection(title, text) {
   return section;
 }
 function openProject(id) {
-  const project = projects.find(item => item.id === id);
+  const project = [...projects, ...galleryProjects].find(item => item.id === id);
   if (!project) return;
   one('#project-dialog-label').textContent = project.label;
   const content = one('#project-dialog-content');
@@ -142,14 +142,22 @@ function openProject(id) {
   const heading = make('h2', project.title, 'case-title');
   heading.id = 'project-dialog-title';
   content.append(heading, make('p', project.intro, 'case-intro'));
+  if (project.screenshot) {
+    const figure = make('figure', undefined, 'case-preview');
+    const preview = make('img'); preview.src = './' + project.screenshot; preview.alt = project.alt; preview.width = 1080; preview.height = 720;
+    figure.append(preview, make('figcaption', 'Captured from the public website · December 2026'));
+    content.append(figure);
+  }
   const stack = make('div', undefined, 'case-stack');
   project.stack.forEach(item => stack.append(make('span', item)));
-  content.append(stack, projectSection('The problem', project.challenge), projectSection('The approach', project.approach));
+  content.append(stack);
+  if (project.challenge) content.append(projectSection('The problem', project.challenge), projectSection('The approach', project.approach));
   const decisions = make('section', undefined, 'case-section');
   const list = make('ul');
-  project.decisions.forEach(item => list.append(make('li', item)));
+  (project.decisions || []).forEach(item => list.append(make('li', item)));
   decisions.append(make('h3', 'A few decisions behind it'), list);
-  content.append(decisions, projectSection('What it demonstrates', project.outcome), make('p', project.note, 'case-note'));
+  if (project.decisions) content.append(decisions, projectSection('What it demonstrates', project.outcome));
+  content.append(make('p', project.note, 'case-note'));
   const links = make('div', undefined, 'case-links');
   if (project.source) {
     const source = make('a', 'Explore the source', 'button button-primary');
