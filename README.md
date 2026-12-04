@@ -36,7 +36,9 @@ Quick find opens with Ctrl+K or Command+K. Search by section, project name or te
 
 Publish the `main` branch root with GitHub Pages. `.nojekyll` keeps the assets unchanged. The main page uses relative asset paths so the website works beneath a repository URL. The custom 404 links to the configured repository base.
 
-Expected site: https://antagonist01.github.io/shivam-dwivedi-portfolio/
+Live site: [shivam-dwivedi-portfolio](https://antagonist01.github.io/shivam-dwivedi-portfolio/)
+
+Verified with six automated tests and browser checks at 320, 393, 768, 1024 and 1440 pixels. The published GitHub Pages site was also checked on desktop and mobile layouts, including all three themes, project dialogs, search, keyboard controls, preference storage and reduced motion.
 
 `resume.html` is the readable print version; `resume.pdf` is its generated one-page download. Keep both aligned when updating the profile. External Google Fonts have system-font fallbacks.
 
