@@ -1,0 +1,47 @@
+# Shivam Dwivedi — Portfolio
+
+A new personal portfolio with three complete color themes, an interactive engineering-process map, filterable projects, accessible case-study dialogs, a keyboard quick finder, responsive navigation and a downloadable résumé.
+
+## Run and verify
+
+No installation or build step is required. The website uses HTML, CSS and JavaScript modules.
+
+```sh
+npm run dev
+# Open http://127.0.0.1:3220
+npm test
+npm run check
+```
+
+Node.js is used for the small test suite; Python 3 serves the local preview. Production is a static website.
+
+## Content and boundaries
+
+- `assets/content.js` holds project descriptions, source/live links, workflow text and contact information.
+- `index.html` keeps the main profile, project cards, experience and contact links available before JavaScript loads.
+- The newer user-supplied résumé is the source for employment dates and professional outcomes. The figures for GateMR processing/error improvements and weekly reporting time saved are experience claims supplied by the owner, not portfolio benchmarks.
+- The public JSON-backed Carbon Records Manager is distinct from the employer's MS SQL system. The footprint calculator is described as an estimation prototype with session-local history. The Power BI repository contains one Amazon dashboard workbook.
+- The résumé-improvement advice was treated as suggestions, not proof of RAG, Snowflake, PySpark, vector-database or cloud-platform experience. Those claims were not added.
+- No employer assets, company workspaces, generated records, private datasets, account secrets or email/Drive content were copied. Existing repositories were used as references and were not modified.
+- Paisa links to its public app; its private repository is not offered as a public source destination.
+- Project graphics are custom illustrations. Sample expense amounts and charts are labelled as previews, not real account or business data.
+
+## Themes and interactions
+
+Violet / Solar uses purple, lilac and pale yellow. Black / Ember uses black and shades of red. Muted / Nocturne uses charcoal, plum, slate and dusty taupe. The selection is remembered locally when storage is available. Motion can be paused, and system reduced-motion preferences are respected.
+
+Quick find opens with Ctrl+K or Command+K. Search by section, project name or technology. Project dialogs and capability tabs support keyboard navigation. Contact opens a draft in the visitor's email app; this website does not send mail or store submissions.
+
+## Deployment
+
+Publish the `main` branch root with GitHub Pages. `.nojekyll` keeps the assets unchanged. The main page uses relative asset paths so the website works beneath a repository URL. The custom 404 links to the configured repository base.
+
+Expected site: https://antagonist01.github.io/shivam-dwivedi-portfolio/
+
+`resume.html` is the readable print version; `resume.pdf` is its generated one-page download. Keep both aligned when updating the profile. External Google Fonts have system-font fallbacks.
+
+## Change note
+
+Created the portfolio from the supplied résumé, tempPort reference and verified personal project metadata. Built three switchable palettes, responsive page sections, project filters/case studies, workflow interactions, keyboard search, contact-draft and clipboard feedback, reduced-motion support, PDF résumé and social-preview artwork.
+
+By **Codex (GPT-6; reasoning: not exposed)**.
