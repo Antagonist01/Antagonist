@@ -10,7 +10,6 @@ Public screenshots were captured on 4 December 2026 in an isolated, signed-out b
 | move-it.webp | [Move It](https://antagonist01.github.io/Move-IT/) |
 | drum-kit.webp | [Drum Kit](https://antagonist01.github.io/DrumKit/) |
 | temperature.webp | [Temperature Converter](https://antagonist01.github.io/Task2-Bharat-Intern/) |
-| co2-interface.webp | [CO₂e Entry Interface](https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html) |
 | shadow.webp | [Shadow](https://antagonist01.github.io/Shadow/) |
 | jinwoo.webp | [Sung Jinwoo](https://antagonist01.github.io/SungJinwoo/) |
 | retro-portfolio.webp | [First portfolio experiments](https://antagonist01.github.io/Portfolio/) |

@@ -22,7 +22,7 @@ test('quick find supports case-insensitive multiple terms and empty or unmatched
   assert.deepEqual(searchPortfolio('paisa typescript').map(item => item.id), ['paisa']);
   assert.ok(searchPortfolio('mca').some(item => item.id === 'about'));
   assert.ok(searchPortfolio('email').some(item => item.id === 'contact'));
-  assert.equal(searchPortfolio('').length, 25);
+  assert.equal(searchPortfolio('').length, 24);
   assert.deepEqual(searchPortfolio('<script>alert(1)</script>'), []);
 });
 

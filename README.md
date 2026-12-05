@@ -50,7 +50,7 @@ By **Codex (GPT-6; reasoning: not exposed)**.
 
 ## Public project archive and design refresh
 
-Added ten smaller projects and four earlier portfolio demos with screenshots, short descriptions, public source links and live-site links. The primary project filters still focus on five selected cases. Quick find also searches the archive. The old fictional-character exercises are labelled as such. The Carbon Calculator hosted demo was unavailable during verification, so its case links to source instead.
+The archive contains nine smaller projects and four earlier portfolio demos with screenshots, short descriptions, public source links and live-site links. The primary project filters still focus on five selected cases. Quick find also searches the archive. The old fictional-character exercises are labelled as such. The Carbon Calculator hosted demo was unavailable during verification, so its case links to source instead.
 
 The long page now changes between a dark opening, a warm paper project section, a cool playground, a light About section and a colored Contact panel. All three palette choices remain available. Images are local WebP files, loaded lazily in cards; there are no live embeds, tracking scripts or new dependencies. [Design research and decisions](DESIGN-NOTES.md).
 
@@ -60,3 +60,5 @@ The archive refresh was checked with all fourteen archive dialogs and screenshot
 
 
 The featured and archive Digital Drift cards and their case studies now use the redesigned sign-in screenshot. By Codex (GPT-6.2 Sol; reasoning: not exposed).
+
+Removed the retired CO₂e Entry Interface from the project archive, case studies, and quick search. By Codex (GPT-6.2 Sol; reasoning: not exposed).

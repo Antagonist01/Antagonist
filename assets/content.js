@@ -153,24 +153,6 @@ export const galleryProjects = [
     "note": "An earlier learning project. The screenshot shows its public interface, not a production customer service."
   },
   {
-    "id": "co2-interface",
-    "title": "CO₂e Entry Interface",
-    "summary": "A static exploration of Scope 1, 2 and 3 emissions entry forms, with separate input screens.",
-    "intro": "A static exploration of Scope 1, 2 and 3 emissions entry forms, with separate input screens.",
-    "stack": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "source": "https://github.com/Antagonist01/Prototype-CO2e-Tracker",
-    "live": "https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html",
-    "label": "Interface prototype",
-    "group": "lab",
-    "screenshot": "assets/screenshots/co2-interface.webp",
-    "alt": "CO₂e Entry Interface public website screenshot",
-    "note": "A static interface prototype. These screens do not provide an account-backed reporting service, validated emissions methodology or persistent uploads."
-  },
-  {
     "id": "shadow",
     "title": "Shadow",
     "summary": "A character-inspired fan page experimenting with an illustrated masthead, light surfaces and typography.",
