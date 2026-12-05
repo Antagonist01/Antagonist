@@ -27,7 +27,7 @@ export const projects = [
     outcome: 'A practical personal product with a queue-based capture flow and dev, stage and production release checks.',
   },
   {
-    screenshot: 'assets/screenshots/drift.webp', alt: 'Digital Drift public sign-in page',
+    screenshot: 'assets/screenshots/drift-sign-in.webp', alt: 'Digital Drift redesigned sign-in page with a pink and blue editorial panel', screenshotCaption: 'Redesigned sign-in preview',
     id: 'drift', title: 'Digital Drift', category: 'web', label: 'Publishing platform',
     summary: 'A place for passing thoughts to become published stories.',
     stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL'],
@@ -218,9 +218,10 @@ export const galleryProjects = [
     "live": "https://digital-drift-omega.vercel.app/new",
     "label": "Earlier web project",
     "group": "lab",
-    "screenshot": "assets/screenshots/drift-early.webp",
-    "alt": "Digital Drift · early version public website screenshot",
-    "note": "An earlier public version of Digital Drift. The screenshot is an empty editor; no visitor posts or signed-in account information were captured."
+    "screenshot": "assets/screenshots/drift-sign-in.webp",
+    "alt": "Digital Drift redesigned sign-in page with a pink and blue editorial panel",
+    "screenshotCaption": "Later sign-in redesign",
+    "note": "An earlier public version of Digital Drift. The preview shows the later sign-in redesign."
   },
   {
     "id": "retro-portfolio",

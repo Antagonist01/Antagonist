@@ -1,11 +1,11 @@
 # Public project screenshots
 
-Captured on 4 December 2026 in an isolated, signed-out browser at a desktop viewport. These are native browser captures, not generated mockups. No email, Drive, private account ledger, posts, credentials or employer workspace was accessed. Screenshots are local WebP files; the site does not embed the source apps or send visitors to an image proxy.
+Public screenshots were captured on 4 December 2026 in an isolated, signed-out browser at a desktop viewport. The Digital Drift redesign was captured from its local preview on 5 December 2026. These are native browser captures, not generated mockups. No email, Drive, private account ledger, posts, credentials or employer workspace was accessed. Screenshots are local WebP files; the site does not embed the source apps or send visitors to an image proxy.
 
 | File | Public page |
 | --- | --- |
 | paisa.webp | [Paisa](https://expense-tracker-dun-iota-50.vercel.app) |
-| drift.webp | [Digital Drift](https://digitaldrift-mu.vercel.app/auth/login) |
+| drift-sign-in.webp | Signed-out browser capture of the [Digital Drift sign-in redesign](https://github.com/Antagonist01/DigitalDrift_V1.000.0/pull/1) |
 | tindog.webp | [TinDog](https://antagonist01.github.io/TinDog/) |
 | move-it.webp | [Move It](https://antagonist01.github.io/Move-IT/) |
 | drum-kit.webp | [Drum Kit](https://antagonist01.github.io/DrumKit/) |
@@ -13,7 +13,6 @@ Captured on 4 December 2026 in an isolated, signed-out browser at a desktop view
 | co2-interface.webp | [CO₂e Entry Interface](https://antagonist01.github.io/Prototype-CO2e-Tracker/scope1.html) |
 | shadow.webp | [Shadow](https://antagonist01.github.io/Shadow/) |
 | jinwoo.webp | [Sung Jinwoo](https://antagonist01.github.io/SungJinwoo/) |
-| drift-early.webp | [Digital Drift · early version](https://digital-drift-omega.vercel.app/new) |
 | retro-portfolio.webp | [First portfolio experiments](https://antagonist01.github.io/Portfolio/) |
 | temp-portfolio.webp | [The temporary portfolio](https://antagonist01.github.io/tempPort/) |
 | portfolio1.webp | [Portfolio 1](https://antagonist01.github.io/Portfolio1/) |

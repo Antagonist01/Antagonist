@@ -24,7 +24,7 @@ Node.js is used for the small test suite; Python 3 serves the local preview. Pro
 - The résumé-improvement advice was treated as suggestions, not proof of RAG, Snowflake, PySpark, vector-database or cloud-platform experience. Those claims were not added.
 - No employer assets, company workspaces, generated records, private datasets, account secrets or email/Drive content were copied. The earlier Portfolio1–4 repositories were separately prepared for public hosting at the user’s request; each keeps its own design and includes its own change note.
 - Paisa links to its public app; its private repository is not offered as a public source destination.
-- Paisa, Digital Drift and the project archive use real public-site screenshots. Three data-project graphics remain explicitly illustrative; no private ledger, underlying business dataset or employer desktop screen is pictured. See [capture sources](assets/screenshots/README.md).
+- Paisa and the other archive projects use public-site screenshots. Digital Drift uses a browser capture of the sign-in redesign. Three data-project graphics remain explicitly illustrative; no private ledger, underlying business dataset or employer desktop screen is pictured. See [capture sources](assets/screenshots/README.md).
 
 ## Themes and interactions
 
@@ -57,3 +57,6 @@ The long page now changes between a dark opening, a warm paper project section, 
 By **Codex (GPT-6; reasoning: not exposed)**.
 
 The archive refresh was checked with all fourteen archive dialogs and screenshots at desktop and 320px widths, all three palettes, archive search, and HTTP checks for all sixteen linked live pages. The earlier Portfolio1–4 sites passed their own TypeScript, build, contact-helper and desktop/narrow-browser checks before publication.
+
+
+The featured and archive Digital Drift cards and their case studies now use the redesigned sign-in screenshot. By Codex (GPT-6.2 Sol; reasoning: not exposed).

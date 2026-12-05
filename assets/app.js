@@ -145,7 +145,7 @@ function openProject(id) {
   if (project.screenshot) {
     const figure = make('figure', undefined, 'case-preview');
     const preview = make('img'); preview.src = './' + project.screenshot; preview.alt = project.alt; preview.width = 1080; preview.height = 720;
-    figure.append(preview, make('figcaption', 'Captured from the public website · December 2026'));
+    figure.append(preview, make('figcaption', project.screenshotCaption || 'Captured from the public website · December 2026'));
     content.append(figure);
   }
   const stack = make('div', undefined, 'case-stack');
