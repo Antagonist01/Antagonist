@@ -67,4 +67,4 @@ Added Dice Game to The Playground with a live screenshot, a play link, and the s
 
 Grouped each featured project's preview, details, and actions inside a card on mobile. By Codex (GPT-6.2 Sol; reasoning: not exposed).
 
-Moved featured project names and actions above their previews on mobile and named the destinations on the buttons. By Codex (GPT-6.2 Sol; reasoning: not exposed).
+Restored the screenshot-first mobile project cards. By Codex (GPT-6.2 Sol; reasoning: not exposed).

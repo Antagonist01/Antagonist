@@ -152,9 +152,7 @@ kbd { font: 12px var(--mono); padding: 3px 5px; border: 1px solid var(--line); b
 .project-actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); }
 .project-actions a, .case-button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 0; font-size: 14px; background: none; color: var(--text); }
 .project-actions a { font-size: 13px; color: var(--muted); }
-.case-button .case-plus { font-size: 22px; line-height: 1; color: var(--accent-soft); margin-left: 5px; }
-.project-desktop-label { display: contents; }
-.project-mobile-label { display: none; }
+.case-button span { font-size: 22px; line-height: 1; color: var(--accent-soft); margin-left: 5px; }
 .case-button:hover, .project-actions a:hover { color: var(--accent-soft); }
 .compact .project-art { height: 258px; }
 .compact .project-copy { padding: 24px; }
@@ -286,57 +284,14 @@ dialog::backdrop { background: #000b; backdrop-filter: blur(7px); }
 @media (max-width: 540px) {
   .project-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
   .project-filters button { font-size: 12px; padding: 10px 5px; white-space: normal; }
-}
-
-@media (max-width: 760px) {
-  .work-grid { grid-template-columns: minmax(0, 1fr); }
 
   .work-grid .project-card {
-    display: flex;
-    flex-direction: column;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 12px;
   }
 
-  .work-grid .project-copy { padding: 20px 16px; }
-  .work-grid .project-art {
-    order: 1;
-    border-top: 1px solid var(--line);
-    border-radius: 0;
-  }
-
-  .project-actions {
-    justify-content: flex-start;
-    margin-top: 18px;
-    padding-top: 0;
-    border-top: 0;
-  }
-
-  .project-actions .case-button,
-  .project-actions a {
-    justify-content: center;
-    padding: 8px 12px;
-    border: 1px solid var(--line);
-    border-radius: 8px;
-    text-align: center;
-  }
-
-  .project-actions .case-button {
-    flex: 1 1 100%;
-    background: var(--paper-ink);
-    border-color: var(--paper-ink);
-    color: var(--surface);
-    font-weight: 600;
-  }
-
-  .project-actions a {
-    flex: 1 1 auto;
-    color: var(--text);
-  }
-
-  .project-actions .case-button:hover { background: var(--paper-accent); }
-  .project-actions .project-desktop-label,
-  .project-actions .case-plus { display: none; }
-  .project-actions .project-mobile-label { display: inline; }
+  .work-grid .project-art { border-radius: 0; }
+  .work-grid .project-copy { padding: 20px 16px 12px; }
+  .work-grid .project-actions { margin-top: 18px; padding-top: 8px; }
 }
