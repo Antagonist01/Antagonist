@@ -281,4 +281,17 @@ dialog::backdrop { background: #000b; backdrop-filter: blur(7px); }
 
 .screenshot-bar{width:100%}.gallery-note{min-height:40px;padding:0;background:none;color:var(--text);font-size:13px;text-decoration:underline;text-underline-offset:5px}.gallery-note:hover{color:var(--paper-accent)}
 
-@media(max-width:540px){.project-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.project-filters button{font-size:12px;padding:10px 5px;white-space:normal}}
+@media (max-width: 540px) {
+  .project-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .project-filters button { font-size: 12px; padding: 10px 5px; white-space: normal; }
+
+  .work-grid .project-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+
+  .work-grid .project-art { border-radius: 0; }
+  .work-grid .project-copy { padding: 20px 16px 12px; }
+  .work-grid .project-actions { margin-top: 18px; padding-top: 8px; }
+}

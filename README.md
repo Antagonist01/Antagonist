@@ -64,3 +64,5 @@ The featured and archive Digital Drift cards and their case studies now use the 
 Removed the retired CO₂e Entry Interface from the project archive, case studies, and quick search. By Codex (GPT-6.2 Sol; reasoning: not exposed).
 
 Added Dice Game to The Playground with a live screenshot, a play link, and the source repository. By Codex (GPT-6.2 Sol; reasoning: not exposed).
+
+Grouped each featured project's preview, details, and actions inside a card on mobile. By Codex (GPT-6.2 Sol; reasoning: not exposed).
