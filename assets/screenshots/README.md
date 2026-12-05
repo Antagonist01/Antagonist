@@ -9,6 +9,7 @@ Public screenshots were captured on 4 December 2026 in an isolated, signed-out b
 | tindog.webp | [TinDog](https://antagonist01.github.io/TinDog/) |
 | move-it.webp | [Move It](https://antagonist01.github.io/Move-IT/) |
 | drum-kit.webp | [Drum Kit](https://antagonist01.github.io/DrumKit/) |
+| dice-game.webp | [Dice Game](https://antagonist01.github.io/Dice-Game/) after a roll, captured on 5 December 2026 |
 | temperature.webp | [Temperature Converter](https://antagonist01.github.io/Task2-Bharat-Intern/) |
 | shadow.webp | [Shadow](https://antagonist01.github.io/Shadow/) |
 | jinwoo.webp | [Sung Jinwoo](https://antagonist01.github.io/SungJinwoo/) |

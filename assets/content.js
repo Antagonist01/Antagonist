@@ -135,6 +135,24 @@ export const galleryProjects = [
     "note": "An earlier learning project. The screenshot shows its public interface, not a production customer service."
   },
   {
+    "id": "dice-game",
+    "title": "Dice Game",
+    "summary": "A two-player browser game with animated dice and a scoreboard for repeat rounds.",
+    "intro": "Roll two dice on one device. The higher die wins the round, and a draw keeps both scores the same.",
+    "stack": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "source": "https://github.com/Antagonist01/Dice-Game",
+    "live": "https://antagonist01.github.io/Dice-Game/",
+    "label": "Browser game",
+    "group": "lab",
+    "screenshot": "assets/screenshots/dice-game.webp",
+    "alt": "Two dice on a green tabletop showing Player 1 winning a round",
+    "note": "The redesigned game opens directly from its public link and supports keyboard play and reduced motion."
+  },
+  {
     "id": "temperature",
     "title": "Temperature Converter",
     "summary": "A compact browser tool for converting Celsius and Fahrenheit, made during a web-development internship.",
